@@ -1,0 +1,20 @@
+{
+  "name": "local-llm-gateway",
+  "version": "1.0.0",
+  "description": "Local LLM API transparent proxy tool",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "fastify": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
